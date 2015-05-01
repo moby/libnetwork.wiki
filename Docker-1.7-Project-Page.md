@@ -2,10 +2,9 @@
 
 The following features will be shipped in the Docker 1.7 release
 
-- "Network" will be a first class object in Docker Engine
-- Multiple networks can be created on a Docker Engine
-- The "overlay" driver can be used to span networks across more than one Engine
-- Support for Docker Plugins using the Network Extension Point
+- Network will become a first class object and users can create multiple networks
+- The overlay driver may be used to span networks across more than one Engine
+- Provide support for networking plugins from ecosystem partners
 
 ## Requirements
 
