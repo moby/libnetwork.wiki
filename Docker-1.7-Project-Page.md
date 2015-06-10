@@ -1,4 +1,4 @@
-* [ 0.3 Milestone ](https://github.com/docker/libnetwork/milestones/0.3)
+**Tracking:** [ libnetwork 0.3 Milestone ](https://github.com/docker/libnetwork/milestones/0.3)
 
 ## Features
 
