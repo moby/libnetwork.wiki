@@ -1,3 +1,5 @@
+* [ 0.3 Milestone ](https://github.com/docker/libnetwork/milestones/0.3)
+
 ## Features
 
 The following features will be shipped in the Docker 1.7 release
