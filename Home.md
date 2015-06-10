@@ -1,6 +1,6 @@
 ## libnetwork Project Planning
 
-Project Pages define the goals of each Milestone and identify current progress.
+Project Pages define the goals of each Platform Version Release and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|--------------|----------------| ------------------|
