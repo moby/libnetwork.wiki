@@ -8,7 +8,10 @@ The following features will be shipped in the Docker 1.7 release
 - Network will become a first class object and users can create multiple networks
 - Replace docker networking codebase with libnetwork
 
-## Experimental Features (that is not part of the 1.7 release)
+## Experimental Features
+
+The following are experimental features that are NOT part of the 1.7 release. But are developed in
+the same time-frame in the master branch.
 
 - Provide support for networking plugins from ecosystem partners
 - The overlay driver may be used to span networks across more than one Engine
